@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pygments master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-21 15:09+0000\n"
+"POT-Creation-Date: 2026-12-28 18:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -41,27 +41,36 @@ msgid ""
 "(short of solving the halting problem.) Pygments has extensive unit tests, "
 "automated randomized testing, and is also tested by `OSS-Fuzz <https://"
 "github.com/google/oss-fuzz/tree/master/projects/pygments>`_, but we will "
-"never be able to eliminate all bugs in this area."
+"never be able to eliminate all bugs in this area. In particular, quadratic "
+"time complexity when highlighting specially crafted inputs is hard to avoid "
+"because we try to provide good error recovery behavior for legitimate, but "
+"slightly incorrect, inputs."
 msgstr ""
 
-#: ../../../docs/security.rst:20
+#: ../../../docs/security.rst:23
 msgid "Our recommendations are:"
 msgstr ""
 
-#: ../../../docs/security.rst:22
+#: ../../../docs/security.rst:25
 msgid ""
 "Ensure that the Pygments process is *terminated* after a reasonably short "
 "timeout. In general Pygments should take seconds at most for reasonably-"
 "sized input."
 msgstr ""
 
-#: ../../../docs/security.rst:25
+#: ../../../docs/security.rst:28
 msgid ""
-"*Limit* the number of concurrent Pygments processes to avoid "
-"oversubscription of resources."
+"Limit the number of concurrent Pygments processes to avoid oversubscription "
+"of resources."
 msgstr ""
 
-#: ../../../docs/security.rst:28
+#: ../../../docs/security.rst:30
+msgid ""
+"Limit the size of the input, which also bounds the running time of the cases "
+"that are super-linear in it."
+msgstr ""
+
+#: ../../../docs/security.rst:33
 msgid ""
 "The Pygments authors will treat any bug resulting in long processing times "
 "with high priority -- it's one of those things that will be fixed in a patch "
@@ -69,11 +78,11 @@ msgid ""
 "times, please make sure to attach an input to reproduce it."
 msgstr ""
 
-#: ../../../docs/security.rst:34
+#: ../../../docs/security.rst:39
 msgid "`pip-audit`, CVEs, and GitHub security advisories"
 msgstr ""
 
-#: ../../../docs/security.rst:36
+#: ../../../docs/security.rst:41
 msgid ""
 "We've seen various CVEs and security advisories filed against Pygments "
 "ignoring the guideline above. Typically, they'll report a ReDoS (remote "
@@ -88,7 +97,7 @@ msgid ""
 "specifically sandboxing and resource limitations."
 msgstr ""
 
-#: ../../../docs/security.rst:48
+#: ../../../docs/security.rst:53
 msgid ""
 "If your CI pipeline fails because of automated checks for CVEs, we kindly "
 "ask you to review the particular issue and consider adding an exception "
@@ -102,7 +111,7 @@ msgid ""
 "while we prepare a new release."
 msgstr ""
 
-#: ../../../docs/security.rst:58
+#: ../../../docs/security.rst:63
 msgid ""
 "We try to fix security issues, but we do ask everyone to treat user-provided "
 "input as dangerous and protect in depth against it. If you find a way to "

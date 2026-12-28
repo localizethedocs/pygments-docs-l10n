@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pygments master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-21 15:09+0000\n"
+"POT-Creation-Date: 2026-12-28 18:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -105,4 +105,14 @@ msgid ""
 "class `uncolor` uses the decorated function as a method for filtering.  "
 "(That's why there is a `self` argument that you probably won't end up using "
 "in the method.)"
+msgstr ""
+
+#: ../../../docs/filterdevelopment.rst:77
+msgid ""
+"To try out a filter without registering it as a plugin, give its file to "
+"``pygmentize``::"
+msgstr ""
+
+#: ../../../docs/filterdevelopment.rst:80
+msgid "$ pygmentize -x -F your_filter.py:UncolorFilter:classtoo=1 test.py"
 msgstr ""

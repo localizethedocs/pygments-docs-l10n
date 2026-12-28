@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pygments master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-21 15:09+0000\n"
+"POT-Creation-Date: 2026-12-28 18:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -177,7 +177,7 @@ msgstr ""
 msgid "variable/function names"
 msgstr ""
 
-#: ../../../docs/tokens.rst:72 ../../../docs/tokens.rst:211
+#: ../../../docs/tokens.rst:72 ../../../docs/tokens.rst:220
 msgid "`Literal`"
 msgstr ""
 
@@ -189,7 +189,7 @@ msgstr ""
 msgid "Any literals"
 msgstr ""
 
-#: ../../../docs/tokens.rst:73 ../../../docs/tokens.rst:218
+#: ../../../docs/tokens.rst:73 ../../../docs/tokens.rst:227
 msgid "`String`"
 msgstr ""
 
@@ -201,7 +201,7 @@ msgstr ""
 msgid "string literals"
 msgstr ""
 
-#: ../../../docs/tokens.rst:74 ../../../docs/tokens.rst:264
+#: ../../../docs/tokens.rst:74 ../../../docs/tokens.rst:273
 msgid "`Number`"
 msgstr ""
 
@@ -213,7 +213,7 @@ msgstr ""
 msgid "number literals"
 msgstr ""
 
-#: ../../../docs/tokens.rst:75 ../../../docs/tokens.rst:289
+#: ../../../docs/tokens.rst:75 ../../../docs/tokens.rst:298
 msgid "`Operator`"
 msgstr ""
 
@@ -225,7 +225,7 @@ msgstr ""
 msgid "operators (``+``, ``not``...)"
 msgstr ""
 
-#: ../../../docs/tokens.rst:76 ../../../docs/tokens.rst:301
+#: ../../../docs/tokens.rst:76 ../../../docs/tokens.rst:310
 msgid "`Punctuation`"
 msgstr ""
 
@@ -237,7 +237,7 @@ msgstr ""
 msgid "punctuation (``[``, ``(``...)"
 msgstr ""
 
-#: ../../../docs/tokens.rst:77 ../../../docs/tokens.rst:314
+#: ../../../docs/tokens.rst:77 ../../../docs/tokens.rst:323
 msgid "`Comment`"
 msgstr ""
 
@@ -249,7 +249,7 @@ msgstr ""
 msgid "any kind of comments"
 msgstr ""
 
-#: ../../../docs/tokens.rst:78 ../../../docs/tokens.rst:345
+#: ../../../docs/tokens.rst:78 ../../../docs/tokens.rst:354
 msgid "`Generic`"
 msgstr ""
 
@@ -390,539 +390,564 @@ msgid "`Name.Class`"
 msgstr ""
 
 #: ../../../docs/tokens.rst:146
-msgid ""
-"Class names. Because no lexer can know if a name is a class or a function or "
-"something else this token is meant for class declarations."
+msgid "Class names in definitions and declarations."
+msgstr ""
+
+#: ../../../docs/tokens.rst:148
+msgid "`Name.Class.Ref`"
 msgstr ""
 
 #: ../../../docs/tokens.rst:149
+msgid ""
+"Class names used as references, for example in type annotations or base "
+"class lists, when the lexer can recognize them."
+msgstr ""
+
+#: ../../../docs/tokens.rst:152
 msgid "`Name.Constant`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:150
+#: ../../../docs/tokens.rst:153
 msgid ""
 "Token type for constants. In some languages you can recognise a token by the "
 "way it's defined (the value after a ``const`` keyword for example). In other "
 "languages constants are uppercase by definition (Ruby)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:154
+#: ../../../docs/tokens.rst:157
 msgid "`Name.Decorator`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:155
+#: ../../../docs/tokens.rst:158
 msgid ""
 "Token type for decorators. Decorators are syntactic elements in the Python "
 "language. Similar syntax elements exist in C# and Java."
 msgstr ""
 
-#: ../../../docs/tokens.rst:158
+#: ../../../docs/tokens.rst:161
 msgid "`Name.Entity`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:159
+#: ../../../docs/tokens.rst:162
 msgid "Token type for special entities. (e.g. ``&nbsp;`` in HTML)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:161
+#: ../../../docs/tokens.rst:164
 msgid "`Name.Exception`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:162
+#: ../../../docs/tokens.rst:165
 msgid ""
 "Token type for exception names (e.g. ``RuntimeError`` in Python). Some "
 "languages define exceptions in the function signature (Java). You can "
 "highlight the name of that exception using this token then."
 msgstr ""
 
-#: ../../../docs/tokens.rst:166
+#: ../../../docs/tokens.rst:169
 msgid "`Name.Function`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:167
-msgid "Token type for function names."
+#: ../../../docs/tokens.rst:170
+msgid "Token type for function names in definitions and declarations."
 msgstr ""
 
-#: ../../../docs/tokens.rst:169
+#: ../../../docs/tokens.rst:172
+msgid "`Name.Function.Call`"
+msgstr ""
+
+#: ../../../docs/tokens.rst:173
+msgid "Token type for function names used in calls."
+msgstr ""
+
+#: ../../../docs/tokens.rst:175
 msgid "`Name.Function.Magic`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:170
+#: ../../../docs/tokens.rst:176
 msgid ""
 "same as `Name.Function` but for special function names that have an implicit "
 "use in a language (e.g. ``__init__`` method in Python)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:173
+#: ../../../docs/tokens.rst:179
 msgid "`Name.Label`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:174
+#: ../../../docs/tokens.rst:180
 msgid "Token type for label names (e.g. in languages that support ``goto``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:176
+#: ../../../docs/tokens.rst:182
 msgid "`Name.Namespace`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:177
-msgid ""
-"Token type for namespaces. (e.g. import paths in Java/Python), names "
-"following the ``module``/``namespace`` keyword in other languages."
-msgstr ""
-
-#: ../../../docs/tokens.rst:180
-msgid "`Name.Other`"
-msgstr ""
-
-#: ../../../docs/tokens.rst:181
-msgid "Other names. Normally unused."
-msgstr ""
-
 #: ../../../docs/tokens.rst:183
-msgid "`Name.Property`"
-msgstr ""
-
-#: ../../../docs/tokens.rst:184
-msgid "Additional token type occasionally used for class attributes."
+msgid ""
+"Namespace names in definitions, declarations, and imports, such as names "
+"following a ``module``, ``namespace`` or ``import`` keyword."
 msgstr ""
 
 #: ../../../docs/tokens.rst:186
-msgid "`Name.Tag`"
+msgid "`Name.Namespace.Ref`"
 msgstr ""
 
 #: ../../../docs/tokens.rst:187
-msgid "Tag names (in HTML/XML markup or configuration files)."
+msgid ""
+"Namespace qualifiers used in code, such as ``x`` and ``y`` in ``x::y::z``."
 msgstr ""
 
 #: ../../../docs/tokens.rst:189
-msgid "`Name.Variable`"
+msgid "`Name.Other`"
 msgstr ""
 
 #: ../../../docs/tokens.rst:190
+msgid "Other names. Normally unused."
+msgstr ""
+
+#: ../../../docs/tokens.rst:192
+msgid "`Name.Property`"
+msgstr ""
+
+#: ../../../docs/tokens.rst:193
+msgid "Additional token type occasionally used for class attributes."
+msgstr ""
+
+#: ../../../docs/tokens.rst:195
+msgid "`Name.Tag`"
+msgstr ""
+
+#: ../../../docs/tokens.rst:196
+msgid "Tag names (in HTML/XML markup or configuration files)."
+msgstr ""
+
+#: ../../../docs/tokens.rst:198
+msgid "`Name.Variable`"
+msgstr ""
+
+#: ../../../docs/tokens.rst:199
 msgid ""
 "Token type for variables. Some languages have prefixes for variable names "
 "(PHP, Ruby, Perl). You can highlight them using this token."
 msgstr ""
 
-#: ../../../docs/tokens.rst:193
+#: ../../../docs/tokens.rst:202
 msgid "`Name.Variable.Class`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:194
+#: ../../../docs/tokens.rst:203
 msgid ""
 "same as `Name.Variable` but for class variables (also static variables)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:196
+#: ../../../docs/tokens.rst:205
 msgid "`Name.Variable.Global`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:197
+#: ../../../docs/tokens.rst:206
 msgid ""
 "same as `Name.Variable` but for global variables (used in Ruby, for example)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:200
+#: ../../../docs/tokens.rst:209
 msgid "`Name.Variable.Instance`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:201
+#: ../../../docs/tokens.rst:210
 msgid "same as `Name.Variable` but for instance variables."
 msgstr ""
 
-#: ../../../docs/tokens.rst:203
+#: ../../../docs/tokens.rst:212
 msgid "`Name.Variable.Magic`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:204
+#: ../../../docs/tokens.rst:213
 msgid ""
 "same as `Name.Variable` but for special variable names that have an implicit "
 "use in a language (e.g. ``__doc__`` in Python)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:209
+#: ../../../docs/tokens.rst:218
 msgid "Literals"
 msgstr ""
 
-#: ../../../docs/tokens.rst:212
+#: ../../../docs/tokens.rst:221
 msgid "For any literal (if not further defined)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:214
+#: ../../../docs/tokens.rst:223
 msgid "`Literal.Date`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:215
+#: ../../../docs/tokens.rst:224
 msgid "for date literals (e.g. ``42d`` in Boo)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:219
+#: ../../../docs/tokens.rst:228
 msgid "For any string literal."
 msgstr ""
 
-#: ../../../docs/tokens.rst:221
+#: ../../../docs/tokens.rst:230
 msgid "`String.Affix`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:222
+#: ../../../docs/tokens.rst:231
 msgid ""
 "Token type for affixes that further specify the type of the string they're "
 "attached to (e.g. the prefixes ``r`` and ``u8`` in ``r\"foo\"`` and "
 "``u8\"foo\"``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:225
+#: ../../../docs/tokens.rst:234
 msgid "`String.Backtick`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:226
+#: ../../../docs/tokens.rst:235
 msgid "Token type for strings enclosed in backticks."
 msgstr ""
 
-#: ../../../docs/tokens.rst:228
+#: ../../../docs/tokens.rst:237
 msgid "`String.Char`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:229
+#: ../../../docs/tokens.rst:238
 msgid "Token type for single characters (e.g. Java, C)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:231
+#: ../../../docs/tokens.rst:240
 msgid "`String.Delimiter`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:232
+#: ../../../docs/tokens.rst:241
 msgid ""
 "Token type for delimiting identifiers in \"heredoc\", raw and other similar "
 "strings (e.g. the word ``END`` in Perl code ``print <<'END';``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:235
+#: ../../../docs/tokens.rst:244
 msgid "`String.Doc`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:236
+#: ../../../docs/tokens.rst:245
 msgid "Token type for documentation strings (for example Python)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:238
+#: ../../../docs/tokens.rst:247
 msgid "`String.Double`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:239
+#: ../../../docs/tokens.rst:248
 msgid "Double quoted strings."
 msgstr ""
 
-#: ../../../docs/tokens.rst:241
+#: ../../../docs/tokens.rst:250
 msgid "`String.Escape`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:242
+#: ../../../docs/tokens.rst:251
 msgid "Token type for escape sequences in strings."
 msgstr ""
 
-#: ../../../docs/tokens.rst:244
+#: ../../../docs/tokens.rst:253
 msgid "`String.Heredoc`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:245
+#: ../../../docs/tokens.rst:254
 msgid "Token type for \"heredoc\" strings (e.g. in Ruby or Perl)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:247
+#: ../../../docs/tokens.rst:256
 msgid "`String.Interpol`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:248
+#: ../../../docs/tokens.rst:257
 msgid "Token type for interpolated parts in strings (e.g. ``#{foo}`` in Ruby)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:250
+#: ../../../docs/tokens.rst:259
 msgid "`String.Other`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:251
+#: ../../../docs/tokens.rst:260
 msgid ""
 "Token type for any other strings (for example ``%q{foo}`` string constructs "
 "in Ruby)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:254
+#: ../../../docs/tokens.rst:263
 msgid "`String.Regex`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:255
+#: ../../../docs/tokens.rst:264
 msgid ""
 "Token type for regular expression literals (e.g. ``/foo/`` in JavaScript)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:257
+#: ../../../docs/tokens.rst:266
 msgid "`String.Single`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:258
+#: ../../../docs/tokens.rst:267
 msgid "Token type for single quoted strings."
 msgstr ""
 
-#: ../../../docs/tokens.rst:260
+#: ../../../docs/tokens.rst:269
 msgid "`String.Symbol`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:261
+#: ../../../docs/tokens.rst:270
 msgid "Token type for symbols (e.g. ``:foo`` in LISP or Ruby)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:265
+#: ../../../docs/tokens.rst:274
 msgid "Token type for any number literal."
 msgstr ""
 
-#: ../../../docs/tokens.rst:267
+#: ../../../docs/tokens.rst:276
 msgid "`Number.Bin`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:268
+#: ../../../docs/tokens.rst:277
 msgid "Token type for binary literals (e.g. ``0b101010``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:270
+#: ../../../docs/tokens.rst:279
 msgid "`Number.Float`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:271
+#: ../../../docs/tokens.rst:280
 msgid "Token type for float literals (e.g. ``42.0``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:273
+#: ../../../docs/tokens.rst:282
 msgid "`Number.Hex`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:274
+#: ../../../docs/tokens.rst:283
 msgid "Token type for hexadecimal number literals (e.g. ``0xdeadbeef``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:276
+#: ../../../docs/tokens.rst:285
 msgid "`Number.Integer`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:277
+#: ../../../docs/tokens.rst:286
 msgid "Token type for integer literals (e.g. ``42``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:279
+#: ../../../docs/tokens.rst:288
 msgid "`Number.Integer.Long`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:280
+#: ../../../docs/tokens.rst:289
 msgid "Token type for long integer literals (e.g. ``42L`` in Python)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:282
+#: ../../../docs/tokens.rst:291
 msgid "`Number.Oct`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:283
+#: ../../../docs/tokens.rst:292
 msgid "Token type for octal literals."
 msgstr ""
 
-#: ../../../docs/tokens.rst:287
+#: ../../../docs/tokens.rst:296
 msgid "Operators"
 msgstr ""
 
-#: ../../../docs/tokens.rst:290
+#: ../../../docs/tokens.rst:299
 msgid "For any punctuation operator (e.g. ``+``, ``-``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:292
+#: ../../../docs/tokens.rst:301
 msgid "`Operator.Word`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:293
+#: ../../../docs/tokens.rst:302
 msgid "For any operator that is a word (e.g. ``not``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:297
+#: ../../../docs/tokens.rst:306
 msgid "Punctuation"
 msgstr ""
 
-#: ../../../docs/tokens.rst:302
+#: ../../../docs/tokens.rst:311
 msgid "For any punctuation which is not an operator (e.g. ``[``, ``(``...)"
 msgstr ""
 
-#: ../../../docs/tokens.rst:304
+#: ../../../docs/tokens.rst:313
 msgid "`Punctuation.Marker`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:305
+#: ../../../docs/tokens.rst:314
 msgid ""
 "For markers that point to a location (e.g., carets in Python tracebacks for "
 "syntax errors)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:312
+#: ../../../docs/tokens.rst:321
 msgid "Comments"
 msgstr ""
 
-#: ../../../docs/tokens.rst:315
+#: ../../../docs/tokens.rst:324
 msgid "Token type for any comment."
 msgstr ""
 
-#: ../../../docs/tokens.rst:317
+#: ../../../docs/tokens.rst:326
 msgid "`Comment.Hashbang`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:318
+#: ../../../docs/tokens.rst:327
 msgid ""
 "Token type for hashbang comments (i.e. first lines of files that start with"
 msgstr ""
 
-#: ../../../docs/tokens.rst:319
+#: ../../../docs/tokens.rst:328
 msgid "``#!``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:321
+#: ../../../docs/tokens.rst:330
 msgid "`Comment.Multiline`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:322
+#: ../../../docs/tokens.rst:331
 msgid "Token type for multiline comments."
 msgstr ""
 
-#: ../../../docs/tokens.rst:324
+#: ../../../docs/tokens.rst:333
 msgid "`Comment.Preproc`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:325
+#: ../../../docs/tokens.rst:334
 msgid ""
 "Token type for preprocessor comments (also ``<?php``/``<%`` constructs)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:327
+#: ../../../docs/tokens.rst:336
 msgid "`Comment.PreprocFile`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:328
+#: ../../../docs/tokens.rst:337
 msgid ""
 "Token type for filenames in preprocessor comments, such as include files in "
 "C/C++."
 msgstr ""
 
-#: ../../../docs/tokens.rst:330
+#: ../../../docs/tokens.rst:339
 msgid "`Comment.Single`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:331
+#: ../../../docs/tokens.rst:340
 msgid "Token type for comments that end at the end of a line (e.g. ``# foo``)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:333
+#: ../../../docs/tokens.rst:342
 msgid "`Comment.Special`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:334
+#: ../../../docs/tokens.rst:343
 msgid ""
 "Special data in comments. For example code tags, author and license "
 "information, etc."
 msgstr ""
 
-#: ../../../docs/tokens.rst:339
+#: ../../../docs/tokens.rst:348
 msgid "Generic Tokens"
 msgstr ""
 
-#: ../../../docs/tokens.rst:341
+#: ../../../docs/tokens.rst:350
 msgid ""
 "Generic tokens are for special lexers like the `DiffLexer` that doesn't "
 "really highlight a programming language but a patch file."
 msgstr ""
 
-#: ../../../docs/tokens.rst:346
+#: ../../../docs/tokens.rst:355
 msgid "A generic, unstyled token. Normally you don't use this token type."
 msgstr ""
 
-#: ../../../docs/tokens.rst:348
+#: ../../../docs/tokens.rst:357
 msgid "`Generic.Deleted`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:349
+#: ../../../docs/tokens.rst:358
 msgid "Marks the token value as deleted."
 msgstr ""
 
-#: ../../../docs/tokens.rst:351
+#: ../../../docs/tokens.rst:360
 msgid "`Generic.Emph`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:352
+#: ../../../docs/tokens.rst:361
 msgid "Marks the token value as emphasized."
 msgstr ""
 
-#: ../../../docs/tokens.rst:354
+#: ../../../docs/tokens.rst:363
 msgid "`Generic.Error`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:355
+#: ../../../docs/tokens.rst:364
 msgid "Marks the token value as an error message."
 msgstr ""
 
-#: ../../../docs/tokens.rst:357
+#: ../../../docs/tokens.rst:366
 msgid "`Generic.Heading`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:358
+#: ../../../docs/tokens.rst:367
 msgid "Marks the token value as headline."
 msgstr ""
 
-#: ../../../docs/tokens.rst:360
+#: ../../../docs/tokens.rst:369
 msgid "`Generic.Inserted`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:361
+#: ../../../docs/tokens.rst:370
 msgid "Marks the token value as inserted."
 msgstr ""
 
-#: ../../../docs/tokens.rst:363
+#: ../../../docs/tokens.rst:372
 msgid "`Generic.Output`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:364
+#: ../../../docs/tokens.rst:373
 msgid "Marks the token value as program output (e.g. for python cli lexer)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:366
+#: ../../../docs/tokens.rst:375
 msgid "`Generic.Prompt`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:367
+#: ../../../docs/tokens.rst:376
 msgid "Marks the token value as command prompt (e.g. bash lexer)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:369
+#: ../../../docs/tokens.rst:378
 msgid "`Generic.Strong`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:370
+#: ../../../docs/tokens.rst:379
 msgid "Marks the token value as bold (e.g. for rst lexer)."
 msgstr ""
 
-#: ../../../docs/tokens.rst:372
+#: ../../../docs/tokens.rst:381
 msgid "`Generic.EmphStrong`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:373
+#: ../../../docs/tokens.rst:382
 msgid "Marks the token value as bold and emphasized."
 msgstr ""
 
-#: ../../../docs/tokens.rst:375
+#: ../../../docs/tokens.rst:384
 msgid "`Generic.Subheading`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:376
+#: ../../../docs/tokens.rst:385
 msgid "Marks the token value as subheadline."
 msgstr ""
 
-#: ../../../docs/tokens.rst:378
+#: ../../../docs/tokens.rst:387
 msgid "`Generic.Traceback`"
 msgstr ""
 
-#: ../../../docs/tokens.rst:379
+#: ../../../docs/tokens.rst:388
 msgid "Marks the token value as a part of an error traceback."
 msgstr ""

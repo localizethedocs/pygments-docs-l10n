@@ -37,9 +37,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-08-17 10:03:23 +0200",
-      "hash" : "38f426a6b1cd4ffc6429f5808031b7c62ea57b1f",
-      "title" : "Add heading for 2.22.0."
+      "date" : "2026-12-27 22:34:14 +0100",
+      "hash" : "20a546bcd3567d637bac057203fc156a9e5823a6",
+      "title" : "Merge PR #3355: Prepare RegexLexer token definitions when unpickling"
     }
   },
   "type" : "branch",
