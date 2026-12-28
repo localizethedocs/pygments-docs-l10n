@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pygments master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-21 15:09+0000\n"
+"POT-Creation-Date: 2026-12-28 18:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -81,81 +81,128 @@ msgstr ""
 
 #: ../../../docs/formatterdevelopment.rst:46
 msgid ""
-"Styles are iterable and yield tuples in the form ``(ttype, d)`` where "
-"`ttype` is a token and `d` is a dict with the following keys:"
+"The ``iter_styles()`` method yields tuples in the form ``(ttype, s)`` where "
+"`ttype` is a token and `s` is a :class:`pygments.style.TokenStyle` with the "
+"following attributes; ``token_style(ttype)`` returns the same for a single "
+"token, and for a token type that the style does not define, for the nearest "
+"parent token type that it defines:"
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:49
-msgid "``'color'``"
-msgstr ""
-
-#: ../../../docs/formatterdevelopment.rst:50
-msgid ""
-"Hexadecimal color value (eg: ``'ff0000'`` for red) or `None` if not defined."
+#: ../../../docs/formatterdevelopment.rst:52
+msgid "``color``"
 msgstr ""
 
 #: ../../../docs/formatterdevelopment.rst:53
-msgid "``'bold'``"
+msgid "RGB color value (eg: ``'#ff0000'`` for red) or `None` if not defined."
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:54
-msgid "`True` if the value should be bold"
+#: ../../../docs/formatterdevelopment.rst:55
+msgid "``bold``"
 msgstr ""
 
 #: ../../../docs/formatterdevelopment.rst:56
-msgid "``'italic'``"
+msgid "`True` if the value should be bold"
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:57
-msgid "`True` if the value should be italic"
+#: ../../../docs/formatterdevelopment.rst:58
+msgid "``italic``"
 msgstr ""
 
 #: ../../../docs/formatterdevelopment.rst:59
-msgid "``'underline'``"
+msgid "`True` if the value should be italic"
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:60
-msgid "`True` if the value should be underlined"
+#: ../../../docs/formatterdevelopment.rst:61
+msgid "``underline``"
 msgstr ""
 
 #: ../../../docs/formatterdevelopment.rst:62
-msgid "``'bgcolor'``"
+msgid "`True` if the value should be underlined"
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:63
+#: ../../../docs/formatterdevelopment.rst:64
+msgid "``bgcolor``"
+msgstr ""
+
+#: ../../../docs/formatterdevelopment.rst:65
 msgid ""
-"Hexadecimal color value for the background (eg: ``'eeeeeee'`` for light "
-"gray) or `None` if not defined."
+"RGB color value for the background (eg: ``'#eeeeee'`` for light gray) or "
+"`None` if not defined."
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:66
-msgid "``'border'``"
+#: ../../../docs/formatterdevelopment.rst:68
+msgid "``border``"
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:67
+#: ../../../docs/formatterdevelopment.rst:69
 msgid ""
-"Hexadecimal color value for the border (eg: ``'0000aa'`` for a dark blue) or "
-"`None` for no border."
+"RGB color value for the border (eg: ``'#0000aa'`` for a dark blue) or `None` "
+"for no border."
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:70
-msgid ""
-"Additional keys might appear in the future, formatters should ignore all "
-"keys they don't support."
+#: ../../../docs/formatterdevelopment.rst:72
+msgid "``roman``, ``sans``, ``mono``"
+msgstr ""
+
+#: ../../../docs/formatterdevelopment.rst:73
+msgid "`True` if the value should be in a serif, sans-serif or monospaced font"
 msgstr ""
 
 #: ../../../docs/formatterdevelopment.rst:75
+msgid "``ansicolor``, ``bgansicolor``"
+msgstr ""
+
+#: ../../../docs/formatterdevelopment.rst:76
+msgid ""
+"The name of the color (eg: ``'ansired'``) if the style gives the color or "
+"the background color as an ANSI color, otherwise `None`; the colors "
+"themselves are then the RGB values of the ANSI colors."
+msgstr ""
+
+#: ../../../docs/formatterdevelopment.rst:80
+msgid ""
+"A color is an RGB value (``'#rrggbb'``), or `None` if it is not defined or "
+"has no RGB value. A formatter for a format that knows CSS colors can pass "
+"``css_colors=True`` to ``iter_styles()`` and ``token_style()`` to get the "
+"CSS values such as ``'transparent'`` or ``'var(--text)'`` as well, and an "
+"RGB value in its shortest form (``'#F00'``)."
+msgstr ""
+
+#: ../../../docs/formatterdevelopment.rst:86
+msgid ""
+"The colors that apply to the style as a whole, such as the background of the "
+"code, are returned by ``global_colors()``, again with the argument "
+"``css_colors``, as a :class:`pygments.style.GlobalColors` with the "
+"attributes ``background_color``, ``highlight_color``, ``line_number_color``, "
+"``line_number_background_color``, ``line_number_special_color`` and "
+"``line_number_special_background_color``."
+msgstr ""
+
+#: ../../../docs/formatterdevelopment.rst:93
+msgid ""
+"Additional attributes might appear in the future, formatters should ignore "
+"all attributes they don't support."
+msgstr ""
+
+#: ../../../docs/formatterdevelopment.rst:96
+msgid ""
+"Styles used to be iterable and yield dictionaries with the keys ``'color'``, "
+"``'bgcolor'`` and so on, in which an RGB value was without the ``#``. This, "
+"``style_for_token()`` and ``list_styles()`` are deprecated."
+msgstr ""
+
+#: ../../../docs/formatterdevelopment.rst:103
 msgid "HTML 3.2 Formatter"
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:77
+#: ../../../docs/formatterdevelopment.rst:105
 msgid ""
 "For an more complex example, let's implement a HTML 3.2 Formatter. We don't "
 "use CSS but inline markup (``<u>``, ``<font>``, etc). Because this isn't "
 "good style this formatter isn't in the standard library ;-)"
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:81
+#: ../../../docs/formatterdevelopment.rst:109
 msgid ""
 "from pygments.formatter import Formatter\n"
 "\n"
@@ -169,22 +216,22 @@ msgid ""
 "        # method later\n"
 "        self.styles = {}\n"
 "\n"
-"        # we iterate over the `_styles` attribute of a style item\n"
-"        # that contains the parsed style values.\n"
-"        for token, style in self.style:\n"
+"        # iter_styles() yields the parsed style of every token as a\n"
+"        # TokenStyle.  A color is '#rrggbb', or None if it has no RGB\n"
+"        # value.  A format that knows CSS colors can pass\n"
+"        # css_colors=True to also get values such as 'transparent'.\n"
+"        for token, style in self.style.iter_styles():\n"
 "            start = end = ''\n"
-"            # a style item is a tuple in the following form:\n"
-"            # colors are readily specified in hex: 'RRGGBB'\n"
-"            if style['color']:\n"
-"                start += '<font color=\"#%s\">' % style['color']\n"
+"            if style.color:\n"
+"                start += '<font color=\"%s\">' % style.color\n"
 "                end = '</font>' + end\n"
-"            if style['bold']:\n"
+"            if style.bold:\n"
 "                start += '<b>'\n"
 "                end = '</b>' + end\n"
-"            if style['italic']:\n"
+"            if style.italic:\n"
 "                start += '<i>'\n"
 "                end = '</i>' + end\n"
-"            if style['underline']:\n"
+"            if style.underline:\n"
 "                start += '<u>'\n"
 "                end = '</u>' + end\n"
 "            self.styles[token] = (start, end)\n"
@@ -231,7 +278,7 @@ msgid ""
 "        outfile.write('</pre>\\n')"
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:156
+#: ../../../docs/formatterdevelopment.rst:184
 msgid ""
 "The comments should explain it. Again, this formatter doesn't override the "
 "`get_style_defs()` method. If we would have used CSS classes instead of "
@@ -239,11 +286,11 @@ msgid ""
 "purpose the `get_style_defs()` method exists:"
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:163
+#: ../../../docs/formatterdevelopment.rst:191
 msgid "Generating Style Definitions"
 msgstr ""
 
-#: ../../../docs/formatterdevelopment.rst:165
+#: ../../../docs/formatterdevelopment.rst:193
 msgid ""
 "Some formatters like the `LatexFormatter` and the `HtmlFormatter` don't "
 "output inline markup but reference either macros or css classes. Because the "

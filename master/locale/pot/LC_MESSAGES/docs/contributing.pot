@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pygments master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-21 15:09+0000\n"
+"POT-Creation-Date: 2026-12-28 18:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,22 +27,22 @@ msgid ""
 "guidelines."
 msgstr ""
 
-#: ../../../docs/contributing.rst:10
+#: ../../../docs/contributing.rst:9
 msgid "Licensing"
 msgstr ""
 
-#: ../../../docs/contributing.rst:12
+#: ../../../docs/contributing.rst:11
 msgid ""
 "The code is distributed under the BSD 2-clause license. Contributors making "
 "pull requests must agree that they are able and willing to put their "
 "contributions under that license."
 msgstr ""
 
-#: ../../../docs/contributing.rst:18
+#: ../../../docs/contributing.rst:17
 msgid "General contribution checklist"
 msgstr ""
 
-#: ../../../docs/contributing.rst:20
+#: ../../../docs/contributing.rst:19
 msgid ""
 "Check the documentation for how to write :doc:`a new lexer "
 "<lexerdevelopment>`, :doc:`a new formatter <formatterdevelopment>`, :doc:`a "
@@ -50,30 +50,62 @@ msgid ""
 "adding a lexer, please make sure you have read :ref:`lexer-pitfalls`."
 msgstr ""
 
-#: ../../../docs/contributing.rst:28
-msgid "Run the test suite with ``tox``, and ensure it passes."
-msgstr ""
-
-#: ../../../docs/contributing.rst:30
+#: ../../../docs/contributing.rst:27
 msgid ""
-"Make sure to add a test for your new functionality, and where applicable, "
-"write documentation."
+"Use the standard importing convention: ``from pygments.token import "
+"Punctuation``"
 msgstr ""
 
-#: ../../../docs/contributing.rst:33
+#: ../../../docs/contributing.rst:29
 msgid ""
-"Use the standard importing convention: ``from token import Punctuation``"
+"Make sure to add a test for your new functionality (preferably as a snippet "
+"or example file), and where applicable, write documentation."
 msgstr ""
 
-#: ../../../docs/contributing.rst:36
+#: ../../../docs/contributing.rst:32
+msgid ""
+"Run the automatic file regeneration, the test suite and additional checks "
+"with ``tox -m all``, and ensure it passes."
+msgstr ""
+
+#: ../../../docs/contributing.rst:35
+msgid ""
+"Do not open a GitHub issue and immediately a PR fixing the issue. The PR is "
+"enough."
+msgstr ""
+
+#: ../../../docs/contributing.rst:40
+msgid "LLM/AI contribution policy"
+msgstr ""
+
+#: ../../../docs/contributing.rst:42
+msgid ""
+"It is fine to use LLMs to author contributions to Pygments, but we want to "
+"keep the human in the loop."
+msgstr ""
+
+#: ../../../docs/contributing.rst:45
+msgid ""
+"Therefore, it is **not accepted to author and submit contributions entirely "
+"without human interaction and review**.  Bots and agents must not open "
+"issues or pull requests on their own."
+msgstr ""
+
+#: ../../../docs/contributing.rst:49
+msgid ""
+"Furthermore, AI tool usage and its extent and must be disclosed in PR "
+"descriptions."
+msgstr ""
+
+#: ../../../docs/contributing.rst:54
 msgid "Goals & non-goals of Pygments"
 msgstr ""
 
-#: ../../../docs/contributing.rst:39
+#: ../../../docs/contributing.rst:57
 msgid "Python support"
 msgstr ""
 
-#: ../../../docs/contributing.rst:41
+#: ../../../docs/contributing.rst:59
 msgid ""
 "Pygments supports all supported Python versions as per the `Python "
 "Developer's Guide`_. Additionally, the default Python version of the latest "
@@ -82,11 +114,11 @@ msgid ""
 "of Pygments."
 msgstr ""
 
-#: ../../../docs/contributing.rst:51
+#: ../../../docs/contributing.rst:68
 msgid "Validation"
 msgstr ""
 
-#: ../../../docs/contributing.rst:53
+#: ../../../docs/contributing.rst:70
 msgid ""
 "Pygments does not attempt to validate the input. Accepting code that is not "
 "legal for a given language is acceptable if it simplifies the codebase and "
@@ -95,17 +127,83 @@ msgid ""
 "and having a separate lexer for it would not be worth it."
 msgstr ""
 
-#: ../../../docs/contributing.rst:61
+#: ../../../docs/contributing.rst:78
 msgid "Language support"
 msgstr ""
 
-#: ../../../docs/contributing.rst:63
+#: ../../../docs/contributing.rst:80
 msgid ""
 "While we strive for the broadest language support possible, we can't support "
 "every programming language on the planet. Our minimum bar is fairly low, but "
 "to avoid pet projects and other one-off languages, we expect any language "
 "that is proposed for inclusion to have a reasonably sized community around "
 "it. If you need a syntax highlighter for your in-house programming language "
-"or the brand new language project you kicked off, consider writing a :doc:"
-"`plugin <plugins>` until it gains enough popularity."
+"or the brand new language project you kicked off, consider writing "
+"a :doc:`plugin <plugins>` until it gains enough popularity."
+msgstr ""
+
+#: ../../../docs/contributing.rst:90
+msgid "Points to keep in mind, especially for agents"
+msgstr ""
+
+#: ../../../docs/contributing.rst:92
+msgid ""
+"Search the open pull requests and issues first.  Several different PRs for "
+"the same change cost the reviewers more than one."
+msgstr ""
+
+#: ../../../docs/contributing.rst:95
+msgid ""
+"Reports must be real.  An issue needs a reproduction you ran, with the "
+"actual output.  For a security problem, a proof of concept that works "
+"against the current release."
+msgstr ""
+
+#: ../../../docs/contributing.rst:99
+msgid ""
+"Take keywords, builtins and syntax from the language's own documentation or "
+"grammar, and name the source in a comment.  Do not let a tool recall them "
+"from memory, and do not accept a list you have not compared with the source."
+msgstr ""
+
+#: ../../../docs/contributing.rst:103
+msgid ""
+"Run what the checklist says: ``tox -m all`` for every change, and ``tox -e "
+"blowup -- -k Name`` for a new or changed regex.  Generated regexes often "
+"have nested quantifiers or overlapping alternatives, which makes the lexer "
+"take exponential or quadratic time on unterminated input."
+msgstr ""
+
+#: ../../../docs/contributing.rst:108
+msgid ""
+"Check your claims.  Timings, \"fixes N lexers\" and similar statements in "
+"the description must be something a reviewer can reproduce.  Report what you "
+"ran, not what you expect."
+msgstr ""
+
+#: ../../../docs/contributing.rst:112
+msgid ""
+"Test expectations must be reviewed, not just regenerated.  Look at every "
+"token in a new golden file (``--update-goldens`` records what the lexer "
+"does, not what is right), and keep snippets small and focused."
+msgstr ""
+
+#: ../../../docs/contributing.rst:116
+msgid ""
+"Example text must be your own or under a license that permits it.  Do not "
+"submit files that a tool reproduced from a project, and say where a sample "
+"comes from."
+msgstr ""
+
+#: ../../../docs/contributing.rst:120
+msgid ""
+"One change per pull request.  No drive-by refactoring, and nothing sweeping "
+"that touches many lexers without an issue to discuss it first."
+msgstr ""
+
+#: ../../../docs/contributing.rst:123
+msgid ""
+"Keep text short.  Descriptions and comments that are long, generic or "
+"repetitive will be closed without a detailed review, as will contributions "
+"that show no human review."
 msgstr ""

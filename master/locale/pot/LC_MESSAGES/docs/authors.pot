@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pygments master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-21 15:09+0000\n"
+"POT-Creation-Date: 2026-12-28 18:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,8 +27,8 @@ msgstr ""
 
 #: ../../../../AUTHORS:3
 msgid ""
-"Major developers are Tim Hatch <tim@timhatch.com> and Armin Ronacher <armin."
-"ronacher@active-4.com>."
+"Major developers are Tim Hatch <tim@timhatch.com> and Armin Ronacher "
+"<armin.ronacher@active-4.com>."
 msgstr ""
 
 #: ../../../../AUTHORS:6
@@ -64,7 +64,7 @@ msgstr ""
 msgid "Muthiah Annamalai -- Ezhil lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:16 ../../../../AUTHORS:291
+#: ../../../../AUTHORS:16 ../../../../AUTHORS:296
 msgid "Nikolay Antipov -- OpenSCAD lexer"
 msgstr ""
 
@@ -333,843 +333,875 @@ msgid "Laurent Gautier -- R/S lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:83
-msgid "Alex Gaynor -- PyPy log lexer"
+msgid "Simon Gay -- Verse lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:84
-msgid "Richard Gerkin -- Igor Pro lexer"
+msgid "Alex Gaynor -- PyPy log lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:85
-msgid "Alain Gilbert -- TypeScript lexer"
+msgid "Richard Gerkin -- Igor Pro lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:86
-msgid "Alex Gilding -- BlitzBasic lexer"
+msgid "Alain Gilbert -- TypeScript lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:87
-msgid "GitHub, Inc -- DASM16, Augeas, TOML, and Slash lexers"
+msgid "Alex Gilding -- BlitzBasic lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:88
-msgid "Bertrand Goetzmann -- Groovy lexer"
+msgid "GitHub, Inc -- DASM16, Augeas, TOML, and Slash lexers"
 msgstr ""
 
 #: ../../../../AUTHORS:89
-msgid "Krzysiek Goj -- Scala lexer"
+msgid "Bertrand Goetzmann -- Groovy lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:90
-msgid "Rostyslav Golda -- FloScript lexer"
+msgid "Krzysiek Goj -- Scala lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:91
-msgid "Andrey Golovizin -- BibTeX lexers"
+msgid "Rostyslav Golda -- FloScript lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:92
-msgid "Matt Good -- Genshi, Cheetah lexers"
+msgid "Andrey Golovizin -- BibTeX lexers"
 msgstr ""
 
 #: ../../../../AUTHORS:93
-msgid "Michał Górny -- vim modeline support"
+msgid "Matt Good -- Genshi, Cheetah lexers"
 msgstr ""
 
 #: ../../../../AUTHORS:94
-msgid "Alex Gosse -- TrafficScript lexer"
+msgid "Michał Górny -- vim modeline support"
 msgstr ""
 
 #: ../../../../AUTHORS:95
+msgid "Alex Gosse -- TrafficScript lexer"
+msgstr ""
+
+#: ../../../../AUTHORS:96
 msgid "Patrick Gotthardt -- PHP namespaces support"
 msgstr ""
 
-#: ../../../../AUTHORS:96 ../../../../AUTHORS:279
+#: ../../../../AUTHORS:97 ../../../../AUTHORS:284
 msgid "Hubert Gruniaux -- C and C++ lexer improvements"
 msgstr ""
 
-#: ../../../../AUTHORS:97
+#: ../../../../AUTHORS:98
 msgid "Olivier Guibe -- Asymptote lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:98
+#: ../../../../AUTHORS:99
 msgid "Armin Günther -- Go lexer improvements"
 msgstr ""
 
-#: ../../../../AUTHORS:99
+#: ../../../../AUTHORS:100
 msgid "Phil Hagelberg -- Fennel lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:100
+#: ../../../../AUTHORS:101
 msgid "Florian Hahn -- Boogie lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:101
+#: ../../../../AUTHORS:102
 msgid "Martin Harriman -- SNOBOL lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:102
+#: ../../../../AUTHORS:103
 msgid "Matthew Harrison -- SVG formatter"
 msgstr ""
 
-#: ../../../../AUTHORS:103
+#: ../../../../AUTHORS:104
 msgid "Steven Hazel -- Tcl lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:104
+#: ../../../../AUTHORS:105
 msgid "Dan Michael Heggø -- Turtle lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:105
+#: ../../../../AUTHORS:106
 msgid "Aslak Hellesøy -- Gherkin lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:106
+#: ../../../../AUTHORS:107
 msgid "Greg Hendershott -- Racket lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:107
+#: ../../../../AUTHORS:108
 msgid "Justin Hendrick -- ParaSail lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:108
+#: ../../../../AUTHORS:109
 msgid "Jordi Gutiérrez Hermoso -- Octave lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:109
+#: ../../../../AUTHORS:110
 msgid "David Hess, Fish Software, Inc. -- Objective-J lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:110
+#: ../../../../AUTHORS:111
 msgid "Ken Hilton -- Typographic Number Theory and Arrow lexers"
 msgstr ""
 
-#: ../../../../AUTHORS:111
+#: ../../../../AUTHORS:112
 msgid "Varun Hiremath -- Debian control lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:112
+#: ../../../../AUTHORS:113
 msgid "Rob Hoelz -- Perl 6 lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:113
+#: ../../../../AUTHORS:114
 msgid "Doug Hogan -- Mscgen lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:114
+#: ../../../../AUTHORS:115
 msgid "Ben Hollis -- Mason lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:115
+#: ../../../../AUTHORS:116
 msgid "Max Horn -- GAP lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:116
+#: ../../../../AUTHORS:117
 msgid "Fred Hornsey -- OMG IDL Lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:117
+#: ../../../../AUTHORS:118
 msgid "Alastair Houghton -- Lexer inheritance facility"
 msgstr ""
 
-#: ../../../../AUTHORS:118
+#: ../../../../AUTHORS:119
 msgid "Tim Howard -- BlitzMax lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:119
+#: ../../../../AUTHORS:120
 msgid "Dustin Howett -- Logos lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:120
+#: ../../../../AUTHORS:121
 msgid "Ivan Inozemtsev -- Fantom lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:121
+#: ../../../../AUTHORS:122
 msgid ""
 "Hiroaki Itoh -- Shell console rewrite, Lexers for PowerShell session, MSDOS "
 "session, BC, WDiff"
 msgstr ""
 
-#: ../../../../AUTHORS:123
+#: ../../../../AUTHORS:124
 msgid "Brian R. Jackson -- Tea lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:124
+#: ../../../../AUTHORS:125
 msgid "Alex Jeffery, ChromaWay AB -- Rell lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:125
+#: ../../../../AUTHORS:126
 msgid "Christian Jann -- ShellSession lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:126
+#: ../../../../AUTHORS:127
 msgid ""
 "Jonas Camillus Jeppesen -- Line numbers and line highlighting for RTF-"
 "formatter"
 msgstr ""
 
-#: ../../../../AUTHORS:128
+#: ../../../../AUTHORS:129
 msgid "Dennis Kaarsemaker -- sources.list lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:129
+#: ../../../../AUTHORS:130
 msgid "Dmitri Kabak -- Inferno Limbo lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:130
+#: ../../../../AUTHORS:131
 msgid "Igor Kalnitsky -- vhdl lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:131
+#: ../../../../AUTHORS:132
 msgid "Colin Kennedy - USD lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:132
+#: ../../../../AUTHORS:133
 msgid "Alexander Kit -- MaskJS lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:133
+#: ../../../../AUTHORS:134
 msgid "Pekka Klärck -- Robot Framework lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:134
+#: ../../../../AUTHORS:135
 msgid "Gerwin Klein -- Isabelle lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:135
+#: ../../../../AUTHORS:136
 msgid "Eric Knibbe -- Lasso lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:136
+#: ../../../../AUTHORS:137
 msgid "Stepan Koltsov -- Clay lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:137
+#: ../../../../AUTHORS:138
 msgid "Oliver Kopp - Friendly grayscale style"
 msgstr ""
 
-#: ../../../../AUTHORS:138
+#: ../../../../AUTHORS:139
 msgid "Adam Koprowski -- Opa lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:139
+#: ../../../../AUTHORS:140
 msgid "Benjamin Kowarsch -- Modula-2 lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:140
-msgid "Domen Kožar -- Nix lexer"
-msgstr ""
-
 #: ../../../../AUTHORS:141
-msgid "Oleh Krekel -- Emacs Lisp lexer"
+msgid "Jakub Kozłowski -- HOCON lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:142
-msgid "Alexander Kriegisch -- Kconfig and AspectJ lexers"
+msgid "Domen Kožar -- Nix lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:143
-msgid "Marek Kubica -- Scheme lexer"
+msgid "Oleh Krekel -- Emacs Lisp lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:144
-msgid "Jochen Kupperschmidt -- Markdown processor"
+msgid "Alexander Kriegisch -- Kconfig and AspectJ lexers"
 msgstr ""
 
 #: ../../../../AUTHORS:145
-msgid "Gerd Kurzbach -- Modelica lexer"
+msgid "Marek Kubica -- Scheme lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:146
-msgid "Jon Larimer, Google Inc. -- Smali lexer"
+msgid "Jochen Kupperschmidt -- Markdown processor"
 msgstr ""
 
 #: ../../../../AUTHORS:147
-msgid "Olov Lassus -- Dart lexer"
+msgid "Gerd Kurzbach -- Modelica lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:148
-msgid "Matt Layman -- TAP lexer"
+msgid "Jon Larimer, Google Inc. -- Smali lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:149
-msgid "Dan Lazin, Google LLC -- GoogleSQL lexer"
+msgid "Olov Lassus -- Dart lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:150
-msgid "Kristian Lyngstøl -- Varnish lexers"
+msgid "Matt Layman -- TAP lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:151
-msgid "Sylvestre Ledru -- Scilab lexer"
+msgid "Dan Lazin, Google LLC -- GoogleSQL lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:152
-msgid "Chee Sing Lee -- Flatline lexer"
+msgid "Kristian Lyngstøl -- Varnish lexers"
 msgstr ""
 
 #: ../../../../AUTHORS:153
-msgid "Mark Lee -- Vala lexer"
+msgid "Sylvestre Ledru -- Scilab lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:154
-msgid "Thomas Linder Puls -- Visual Prolog lexer"
+msgid "Chee Sing Lee -- Flatline lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:155
-msgid "Pete Lomax -- Phix lexer"
+msgid "Mark Lee -- Vala lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:156
-msgid "Valentin Lorentz -- C++ lexer improvements"
+msgid "Thomas Linder Puls -- Visual Prolog lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:157
-msgid "Ben Mabey -- Gherkin lexer"
+msgid "Pete Lomax -- Phix lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:158
-msgid "Angus MacArthur -- QML lexer"
+msgid "Valentin Lorentz -- C++ lexer improvements"
 msgstr ""
 
 #: ../../../../AUTHORS:159
-msgid "Louis Mandel -- X10 lexer"
+msgid "Ben Mabey -- Gherkin lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:160
-msgid "Louis Marchand -- Eiffel lexer"
+msgid "Angus MacArthur -- QML lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:161
-msgid "Simone Margaritelli -- Hybris lexer"
+msgid "Louis Mandel -- X10 lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:162
-msgid "Tim Martin - World of Warcraft TOC lexer"
+msgid "Louis Marchand -- Eiffel lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:163
-msgid "Kirk McDonald -- D lexer"
+msgid "Simone Margaritelli -- Hybris lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:164
-msgid "Gordon McGregor -- SystemVerilog lexer"
+msgid "Tim Martin - World of Warcraft TOC lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:165
-msgid "Stephen McKamey -- Duel/JBST lexer"
+msgid "Kirk McDonald -- D lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:166
-msgid "Brian McKenna -- F# lexer"
+msgid "Gordon McGregor -- SystemVerilog lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:167
-msgid "Charles McLaughlin -- Puppet lexer"
+msgid "Stephen McKamey -- Duel/JBST lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:168
+msgid "Brian McKenna -- F# lexer"
+msgstr ""
+
+#: ../../../../AUTHORS:169
+msgid "Charles McLaughlin -- Puppet lexer"
+msgstr ""
+
+#: ../../../../AUTHORS:170
 msgid ""
 "Kurt McKee -- Tera Term macro lexer, PostgreSQL updates, MySQL overhaul, "
 "JSON lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:169
+#: ../../../../AUTHORS:171
 msgid "Joe Eli McIlvain -- Savi lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:170
+#: ../../../../AUTHORS:172
 msgid "Lukas Meuser -- BBCode formatter, Lua lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:171
+#: ../../../../AUTHORS:173
 msgid "Bruno Mesquita -- Night Owl style"
 msgstr ""
 
-#: ../../../../AUTHORS:172
+#: ../../../../AUTHORS:174
 msgid "Cat Miller -- Pig lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:173
+#: ../../../../AUTHORS:175
 msgid "Paul Miller -- LiveScript lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:174
+#: ../../../../AUTHORS:176
 msgid "Hong Minhee -- HTTP lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:175
+#: ../../../../AUTHORS:177
 msgid "Michael Mior -- Awk lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:176
+#: ../../../../AUTHORS:178
 msgid "Bruce Mitchener -- Dylan lexer rewrite"
 msgstr ""
 
-#: ../../../../AUTHORS:177
+#: ../../../../AUTHORS:179
 msgid "Reuben Morais -- SourcePawn lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:178
+#: ../../../../AUTHORS:180
 msgid "Jon Morton -- Rust lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:179
+#: ../../../../AUTHORS:181
 msgid "Paulo Moura -- Logtalk lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:180
+#: ../../../../AUTHORS:182
 msgid "Mher Movsisyan -- DTD lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:181
+#: ../../../../AUTHORS:183
 msgid "Dejan Muhamedagic -- Crmsh lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:182
+#: ../../../../AUTHORS:184
 msgid "Adrien Nayrat -- PostgreSQL Explain lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:183
+#: ../../../../AUTHORS:185
 msgid "Ana Nelson -- Ragel, ANTLR, R console lexers"
 msgstr ""
 
-#: ../../../../AUTHORS:184
+#: ../../../../AUTHORS:186
 msgid "David Neto, Google LLC -- WebGPU Shading Language lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:185
+#: ../../../../AUTHORS:187
 msgid "Kurt Neufeld -- Markdown lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:186
+#: ../../../../AUTHORS:188
 msgid "Nam T. Nguyen -- Monokai style"
 msgstr ""
 
-#: ../../../../AUTHORS:187
+#: ../../../../AUTHORS:189
 msgid "Jesper Noehr -- HTML formatter \"anchorlinenos\""
 msgstr ""
 
-#: ../../../../AUTHORS:188
+#: ../../../../AUTHORS:190
 msgid "Mike Nolta -- Julia lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:189
+#: ../../../../AUTHORS:191
 msgid "Avery Nortonsmith -- Pointless lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:190
+#: ../../../../AUTHORS:192
 msgid "Jonas Obrist -- BBCode lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:191
+#: ../../../../AUTHORS:193
 msgid "Edward O'Callaghan -- Cryptol lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:192
+#: ../../../../AUTHORS:194
 msgid "David Oliva -- Rebol lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:193
+#: ../../../../AUTHORS:195
 msgid "Pat Pannuto -- nesC lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:194
+#: ../../../../AUTHORS:196
 msgid "Jon Parise -- Protocol buffers and Thrift lexers"
 msgstr ""
 
-#: ../../../../AUTHORS:195
+#: ../../../../AUTHORS:197
 msgid "Benjamin Peterson -- Test suite refactoring"
 msgstr ""
 
-#: ../../../../AUTHORS:196
+#: ../../../../AUTHORS:198
 msgid "Ronny Pfannschmidt -- BBCode lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:197
+#: ../../../../AUTHORS:199
 msgid "Dominik Picheta -- Nimrod lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:198
+#: ../../../../AUTHORS:200
 msgid "Andrew Pinkham -- RTF Formatter Refactoring"
 msgstr ""
 
-#: ../../../../AUTHORS:199
+#: ../../../../AUTHORS:201
 msgid "Clément Prévost -- UrbiScript lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:200
+#: ../../../../AUTHORS:202
 msgid "Tanner Prynn -- cmdline -x option and loading lexers from files"
 msgstr ""
 
-#: ../../../../AUTHORS:201
+#: ../../../../AUTHORS:203
 msgid "Oleh Prypin -- Crystal lexer (based on Ruby lexer)"
 msgstr ""
 
-#: ../../../../AUTHORS:202
+#: ../../../../AUTHORS:204
 msgid "Nick Psaris -- K and Q lexers"
 msgstr ""
 
-#: ../../../../AUTHORS:203
+#: ../../../../AUTHORS:205
 msgid "Xidorn Quan -- Web IDL lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:204
+#: ../../../../AUTHORS:206
 msgid "Elias Rabel -- Fortran fixed form lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:205
+#: ../../../../AUTHORS:207
 msgid "raichoo -- Idris lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:206
+#: ../../../../AUTHORS:208
 msgid "Daniel Ramirez -- GDScript lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:207
+#: ../../../../AUTHORS:209
 msgid "Kashif Rasul -- CUDA lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:208
+#: ../../../../AUTHORS:210
 msgid "Nathan Reed -- HLSL lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:209
+#: ../../../../AUTHORS:211
 msgid "Justin Reidy -- MXML lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:210
+#: ../../../../AUTHORS:212
 msgid "Jonathon Reinhart, Google LLC -- Soong lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:211
+#: ../../../../AUTHORS:213
 msgid "Norman Richards -- JSON lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:212
+#: ../../../../AUTHORS:214
 msgid "Corey Richardson -- Rust lexer updates"
 msgstr ""
 
-#: ../../../../AUTHORS:213
+#: ../../../../AUTHORS:215
 msgid "Fabrizio Riguzzi -- cplint leder"
 msgstr ""
 
-#: ../../../../AUTHORS:214
+#: ../../../../AUTHORS:216
 msgid "Lubomir Rintel -- GoodData MAQL and CL lexers"
 msgstr ""
 
-#: ../../../../AUTHORS:215
+#: ../../../../AUTHORS:217
 msgid "Andre Roberge -- Tango style"
 msgstr ""
 
-#: ../../../../AUTHORS:216
+#: ../../../../AUTHORS:218
 msgid "Georg Rollinger -- HSAIL lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:217
+#: ../../../../AUTHORS:219
 msgid "Michiel Roos -- TypoScript lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:218
+#: ../../../../AUTHORS:220
 msgid "Konrad Rudolph -- LaTeX formatter enhancements"
 msgstr ""
 
-#: ../../../../AUTHORS:219
+#: ../../../../AUTHORS:221
 msgid "Mario Ruggier -- Evoque lexers"
 msgstr ""
 
-#: ../../../../AUTHORS:220
+#: ../../../../AUTHORS:222
 msgid "Miikka Salminen -- Lovelace style, Hexdump lexer, lexer enhancements"
 msgstr ""
 
-#: ../../../../AUTHORS:221
+#: ../../../../AUTHORS:223
 msgid "Stou Sandalski -- NumPy, FORTRAN, tcsh and XSLT lexers"
 msgstr ""
 
-#: ../../../../AUTHORS:222
+#: ../../../../AUTHORS:224
 msgid "Matteo Sasso -- Common Lisp lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:223
+#: ../../../../AUTHORS:225
 msgid "Joe Schafer -- Ada lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:224
+#: ../../../../AUTHORS:226
 msgid "Max Schillinger -- TiddlyWiki5 lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:225
+#: ../../../../AUTHORS:227
 msgid "Andrew Schmidt -- X++ lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:226
+#: ../../../../AUTHORS:228
 msgid "Ken Schutte -- Matlab lexers"
 msgstr ""
 
-#: ../../../../AUTHORS:227
+#: ../../../../AUTHORS:229
 msgid "René Schwaiger -- Rainbow Dash style"
 msgstr ""
 
-#: ../../../../AUTHORS:228
+#: ../../../../AUTHORS:230
 msgid "Sebastian Schweizer -- Whiley lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:229
+#: ../../../../AUTHORS:231
 msgid "Tassilo Schweyer -- Io, MOOCode lexers"
 msgstr ""
 
-#: ../../../../AUTHORS:230
+#: ../../../../AUTHORS:232
 msgid "Pablo Seminario -- PromQL lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:231
+#: ../../../../AUTHORS:233
 msgid "Ted Shaw -- AutoIt lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:232
+#: ../../../../AUTHORS:234
 msgid "Joerg Sieker -- ABAP lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:233
+#: ../../../../AUTHORS:235
 msgid "Robert Simmons -- Standard ML lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:234
+#: ../../../../AUTHORS:236
 msgid "Kirill Simonov -- YAML lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:235
+#: ../../../../AUTHORS:237
 msgid "Corbin Simpson -- Monte lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:236
+#: ../../../../AUTHORS:238
 msgid "Ville Skyttä -- ASCII armored lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:237
+#: ../../../../AUTHORS:239
 msgid "Alexander Smishlajev -- Visual FoxPro lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:238
-msgid "Steve Spigarelli -- XQuery lexer"
-msgstr ""
-
-#: ../../../../AUTHORS:239
-msgid "Jerome St-Louis -- eC lexer"
-msgstr ""
-
 #: ../../../../AUTHORS:240
-msgid "Camil Staps -- Clean and NuSMV lexers; Solarized style"
+msgid "Sebastiaan Speck -- Magik lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:241
-msgid "James Strachan -- Kotlin lexer"
+msgid "Steve Spigarelli -- XQuery lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:242
-msgid "Tom Stuart -- Treetop lexer"
+msgid "Jerome St-Louis -- eC lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:243
-msgid "Colin Sullivan -- SuperCollider lexer"
+msgid "Camil Staps -- Clean and NuSMV lexers; Solarized style"
 msgstr ""
 
 #: ../../../../AUTHORS:244
-msgid "Ben Swift -- Extempore lexer"
+msgid "Avery Sterk -- MUMPS lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:245
-msgid "tatt61880 -- Kuin lexer"
+msgid "James Strachan -- Kotlin lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:246
-msgid "Edoardo Tenani -- Arduino lexer"
+msgid "Tom Stuart -- Treetop lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:247
-msgid "Tiberius Teng -- default style overhaul"
+msgid "Styx0x6 -- Elasticsearch Query Language (ES|QL) lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:248
-msgid "Jeremy Thurgood -- Erlang, Squid config lexers"
+msgid "Colin Sullivan -- SuperCollider lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:249
-msgid "Brian Tiffin -- OpenCOBOL lexer"
+msgid "Ben Swift -- Extempore lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:250
-msgid "Bob Tolbert -- Hy lexer"
+msgid "tatt61880 -- Kuin lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:251
-msgid "Doug Torrance -- Macaulay2 lexer"
+msgid "Edoardo Tenani -- Arduino lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:252
-msgid "Matthias Trute -- Forth lexer"
+msgid "Tiberius Teng -- default style overhaul"
 msgstr ""
 
 #: ../../../../AUTHORS:253
-msgid "Tuoa Spi T4 -- Bdd lexer"
+msgid "Jeremy Thurgood -- Erlang, Squid config lexers"
 msgstr ""
 
 #: ../../../../AUTHORS:254
-msgid "Erick Tryzelaar -- Felix lexer"
+msgid "Brian Tiffin -- OpenCOBOL lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:255
-msgid "Alexander Udalov -- Kotlin lexer improvements"
+msgid "Bob Tolbert -- Hy lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:256
-msgid "Thomas Van Doren -- Chapel lexer"
+msgid "Doug Torrance -- Macaulay2 lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:257
-msgid "Dave Van Ee -- Uxntal lexer updates"
+msgid "Matthias Trute -- Forth lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:258
-msgid "Daniele Varrazzo -- PostgreSQL lexers"
+msgid "Tuoa Spi T4 -- Bdd lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:259
-msgid "Abe Voelker -- OpenEdge ABL lexer"
+msgid "Erick Tryzelaar -- Felix lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:260
-msgid "Pepijn de Vos -- HTML formatter CTags support"
+msgid "Alexander Udalov -- Kotlin lexer improvements"
 msgstr ""
 
 #: ../../../../AUTHORS:261
-msgid "Matthias Vallentin -- Bro lexer"
+msgid "Thomas Van Doren -- Chapel lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:262
-msgid "Benoît Vinot -- AMPL lexer"
+msgid "Dave Van Ee -- Uxntal lexer updates"
 msgstr ""
 
 #: ../../../../AUTHORS:263
-msgid "Linh Vu Hong -- RSL lexer"
+msgid "Daniele Varrazzo -- PostgreSQL lexers"
 msgstr ""
 
 #: ../../../../AUTHORS:264
-msgid "Taavi Väänänen -- Debian control, PHP lexers"
+msgid "Abe Voelker -- OpenEdge ABL lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:265
-msgid "Immanuel Washington -- Smithy lexer"
+msgid "Pepijn de Vos -- HTML formatter CTags support"
 msgstr ""
 
 #: ../../../../AUTHORS:266
-msgid "Nathan Weizenbaum -- Haml and Sass lexers"
+msgid "Matthias Vallentin -- Bro lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:267
-msgid "Nathan Whetsell -- Csound lexers"
+msgid "Benoît Vinot -- AMPL lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:268
-msgid "Dietmar Winkler -- Modelica lexer"
+msgid "Linh Vu Hong -- RSL lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:269
-msgid "Nils Winter -- Smalltalk lexer"
+msgid "Taavi Väänänen -- Debian control, PHP lexers"
 msgstr ""
 
 #: ../../../../AUTHORS:270
-msgid "Trevor Woerner -- BitBake lexer"
+msgid "Immanuel Washington -- Smithy lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:271
-msgid "Davy Wybiral -- Clojure lexer"
+msgid "Nathan Weizenbaum -- Haml and Sass lexers"
 msgstr ""
 
 #: ../../../../AUTHORS:272
-msgid "Whitney Young -- ObjectiveC lexer"
+msgid "Nathan Whetsell -- Csound lexers"
 msgstr ""
 
 #: ../../../../AUTHORS:273
-msgid "Diego Zamboni -- CFengine3 lexer"
+msgid "Dietmar Winkler -- Modelica lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:274
-msgid "Enrique Zamudio -- Ceylon lexer"
+msgid "Nils Winter -- Smalltalk lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:275
-msgid "Alex Zimin -- Nemerle lexer"
+msgid "Trevor Woerner -- BitBake lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:276
-msgid "Rob Zimmerman -- Kal lexer"
+msgid "Davy Wybiral -- Clojure lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:277
-msgid "Evgenii Zheltonozhskii -- Maple lexer"
+msgid "Whitney Young -- ObjectiveC lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:278
-msgid "Vincent Zurczak -- Roboconf lexer"
+msgid "Diego Zamboni -- CFengine3 lexer"
+msgstr ""
+
+#: ../../../../AUTHORS:279
+msgid "Enrique Zamudio -- Ceylon lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:280
-msgid "Thomas Symalla -- AMDGPU Lexer"
+msgid "Alex Zimin -- Nemerle lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:281
-msgid "15b3 -- Image Formatter improvements"
+msgid "Rob Zimmerman -- Kal lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:282
-msgid "Fabian Neumann -- CDDL lexer"
+msgid "Evgenii Zheltonozhskii -- Maple lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:283
-msgid "Thomas Duboucher -- CDDL lexer"
-msgstr ""
-
-#: ../../../../AUTHORS:284
-msgid "Philipp Imhof -- Pango Markup formatter"
+msgid "Vincent Zurczak -- Roboconf lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:285
-msgid "Thomas Voss -- Sed lexer"
+msgid "Thomas Symalla -- AMDGPU Lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:286
-msgid "Martin Fischer -- WCAG contrast testing"
+msgid "15b3 -- Image Formatter improvements"
 msgstr ""
 
 #: ../../../../AUTHORS:287
-msgid "Marc Auberer -- Spice lexer"
+msgid "Fabian Neumann -- CDDL lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:288
-msgid "Amr Hesham -- Carbon lexer"
+msgid "Thomas Duboucher -- CDDL lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:289
-msgid "diskdance -- Wikitext lexer"
+msgid "Philipp Imhof -- Pango Markup formatter"
 msgstr ""
 
 #: ../../../../AUTHORS:290
-msgid "vanillajonathan -- PRQL lexer"
+msgid "Thomas Voss -- Sed lexer"
+msgstr ""
+
+#: ../../../../AUTHORS:291
+msgid "Martin Fischer -- WCAG contrast testing"
 msgstr ""
 
 #: ../../../../AUTHORS:292
-msgid "Markus Meyer, Nextron Systems -- YARA lexer"
+msgid "Marc Auberer -- Spice lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:293
-msgid "Hannes Römer -- Mojo lexer"
+msgid "Amr Hesham -- Carbon lexer"
 msgstr ""
 
 #: ../../../../AUTHORS:294
+msgid "diskdance -- Wikitext lexer"
+msgstr ""
+
+#: ../../../../AUTHORS:295
+msgid "vanillajonathan -- PRQL lexer"
+msgstr ""
+
+#: ../../../../AUTHORS:297
+msgid "Markus Meyer, Nextron Systems -- YARA lexer"
+msgstr ""
+
+#: ../../../../AUTHORS:298
+msgid "Hannes Römer -- Mojo lexer"
+msgstr ""
+
+#: ../../../../AUTHORS:299
 msgid "Jan Frederik Schaefer -- PDDL lexer"
 msgstr ""
 
-#: ../../../../AUTHORS:296
+#: ../../../../AUTHORS:300
+msgid "Rahul Dewasi -- Bash here-document delimiter fixes"
+msgstr ""
+
+#: ../../../../AUTHORS:301
+msgid "Roberto Prevato -- Bicep lexer"
+msgstr ""
+
+#: ../../../../AUTHORS:302
+msgid "Naoum Hankache -- Raku lexer improvements"
+msgstr ""
+
+#: ../../../../AUTHORS:304
 msgid "Many thanks for all contributions!"
 msgstr ""

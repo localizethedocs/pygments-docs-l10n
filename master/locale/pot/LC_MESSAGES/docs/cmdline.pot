@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pygments master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-21 15:09+0000\n"
+"POT-Creation-Date: 2026-12-28 18:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -23,8 +23,8 @@ msgstr ""
 
 #: ../../../docs/cmdline.rst:7
 msgid ""
-"You can use Pygments from the shell, provided you installed the :program:"
-"`pygmentize` script::"
+"You can use Pygments from the shell, provided you installed "
+"the :program:`pygmentize` script::"
 msgstr ""
 
 #: ../../../docs/cmdline.rst:10
@@ -92,8 +92,8 @@ msgstr ""
 msgid ""
 "The ``-f`` option selects a formatter (as with ``-l``, it can also be "
 "omitted if an output file name is given and has a supported extension). If "
-"no output file name is given and ``-f`` is omitted, the :class:`."
-"TerminalFormatter` is used."
+"no output file name is given and ``-f`` is omitted, "
+"the :class:`.TerminalFormatter` is used."
 msgstr ""
 
 #: ../../../docs/cmdline.rst:53
@@ -107,8 +107,8 @@ msgstr ""
 #: ../../../docs/cmdline.rst:57
 msgid ""
 "To create a full HTML document, including line numbers and stylesheet (using "
-"the \"emacs\" style), highlighting the Python file ``test.py`` to ``test."
-"html``::"
+"the \"emacs\" style), highlighting the Python file ``test.py`` to "
+"``test.html``::"
 msgstr ""
 
 #: ../../../docs/cmdline.rst:60
@@ -189,8 +189,9 @@ msgstr ""
 #: ../../../docs/cmdline.rst:105
 msgid ""
 "For an explanation what ``-a`` means for :doc:`a particular formatter "
-"<formatters>`, look for the `arg` argument for the formatter's :meth:`."
-"get_style_defs() <pygments.formatter.Formatter.get_style_defs()>` method."
+"<formatters>`, look for the `arg` argument for the "
+"formatter's :meth:`.get_style_defs() "
+"<pygments.formatter.Formatter.get_style_defs()>` method."
 msgstr ""
 
 #: ../../../docs/cmdline.rst:111
@@ -258,7 +259,7 @@ msgid "$ tail -f sql.log | pygmentize -s -l sql"
 msgstr ""
 
 #: ../../../docs/cmdline.rst:154
-msgid "Custom Lexers and Formatters"
+msgid "Custom Lexers, Formatters, Styles and Filters"
 msgstr ""
 
 #: ../../../docs/cmdline.rst:158
@@ -287,86 +288,106 @@ msgid ""
 msgstr ""
 
 #: ../../../docs/cmdline.rst:173
+msgid ""
+"Styles and filters can be loaded in the same way. The default class names "
+"are CustomStyle and CustomFilter::"
+msgstr ""
+
+#: ../../../docs/cmdline.rst:176
+msgid ""
+"$ pygmentize -O style=your_style.py -F your_filter.py -x test.py\n"
+"$ pygmentize -S your_style.py:SomeStyle -f html -x"
+msgstr ""
+
+#: ../../../docs/cmdline.rst:179
+msgid "Options for a filter follow after another colon::"
+msgstr ""
+
+#: ../../../docs/cmdline.rst:181
+msgid "$ pygmentize -F your_filter.py:SomeFilter:option=value -x test.py"
+msgstr ""
+
+#: ../../../docs/cmdline.rst:185
 msgid "Getting help"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:175
+#: ../../../docs/cmdline.rst:187
 msgid ""
 "The ``-L`` option lists lexers, formatters, along with their short names and "
 "supported file name extensions, styles and filters. If you want to see only "
 "one category, give it as an argument::"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:179
+#: ../../../docs/cmdline.rst:191
 msgid "$ pygmentize -L filters"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:181
+#: ../../../docs/cmdline.rst:193
 msgid "will list only all installed filters."
 msgstr ""
 
-#: ../../../docs/cmdline.rst:185
+#: ../../../docs/cmdline.rst:197
 msgid ""
 "The ``--json`` option can be used in conjunction with the ``-L`` option to "
 "output its contents as JSON. Thus, to print all the installed styles and "
 "their description in JSON, use the command::"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:189
+#: ../../../docs/cmdline.rst:201
 msgid "$ pygmentize -L styles --json"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:191
+#: ../../../docs/cmdline.rst:203
 msgid ""
 "The ``-H`` option will give you detailed information (the same that can be "
 "found in this documentation) about a lexer, formatter or filter. Usage is as "
 "follows::"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:194
+#: ../../../docs/cmdline.rst:206
 msgid "$ pygmentize -H formatter html"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:196
+#: ../../../docs/cmdline.rst:208
 msgid "will print the help for the HTML formatter, while ::"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:198
+#: ../../../docs/cmdline.rst:210
 msgid "$ pygmentize -H lexer python"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:200
+#: ../../../docs/cmdline.rst:212
 msgid "will print the help for the Python lexer, etc."
 msgstr ""
 
-#: ../../../docs/cmdline.rst:204
+#: ../../../docs/cmdline.rst:216
 msgid "A note on encodings"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:208
+#: ../../../docs/cmdline.rst:220
 msgid ""
 "Pygments tries to be smart regarding encodings in the formatting process:"
 msgstr ""
 
-#: ../../../docs/cmdline.rst:210
+#: ../../../docs/cmdline.rst:222
 msgid ""
 "If you give an ``encoding`` option, it will be used as the input and output "
 "encoding."
 msgstr ""
 
-#: ../../../docs/cmdline.rst:213
+#: ../../../docs/cmdline.rst:225
 msgid ""
 "If you give an ``outencoding`` option, it will override ``encoding`` as the "
 "output encoding."
 msgstr ""
 
-#: ../../../docs/cmdline.rst:216
+#: ../../../docs/cmdline.rst:228
 msgid ""
 "If you give an ``inencoding`` option, it will override ``encoding`` as the "
 "input encoding."
 msgstr ""
 
-#: ../../../docs/cmdline.rst:219
+#: ../../../docs/cmdline.rst:231
 msgid ""
 "If you don't give an encoding and have given an output file, the default "
 "encoding for lexer and formatter is the terminal encoding or the default "
@@ -374,7 +395,7 @@ msgid ""
 "will pass through all non-ASCII characters)."
 msgstr ""
 
-#: ../../../docs/cmdline.rst:224
+#: ../../../docs/cmdline.rst:236
 msgid ""
 "If you don't give an encoding and haven't given an output file (that means "
 "output is written to the console), the default encoding for lexer and "
